@@ -646,5 +646,14 @@
     "page_no": 11,
     "facility": "積凪（共通）",
     "posted_at": "2026-11-29T10:00:36.961137+09:00"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "pm",
+    "kind": "frequent",
+    "id": "PBxWh2N9JNZTzGb4",
+    "page_no": 2,
+    "facility": null,
+    "posted_at": "2026-11-29T22:48:47.669519+09:00"
   }
 ]
