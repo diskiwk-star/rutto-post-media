@@ -673,5 +673,14 @@
     "page_no": 20,
     "facility": "Archipelago TSUSHIMA",
     "posted_at": "2026-12-01T18:06:07.547122+09:00"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "pm",
+    "kind": "daily",
+    "id": "PB8YhDC2WGBtLFkX",
+    "page_no": 30,
+    "facility": "ARIAKE palm tree house",
+    "posted_at": "2026-12-03T19:11:24.925422+09:00"
   }
 ]
