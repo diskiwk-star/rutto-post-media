@@ -700,5 +700,14 @@
     "page_no": 3,
     "facility": null,
     "posted_at": "2026-12-05T11:06:18.033027+09:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "pm",
+    "kind": "daily",
+    "id": "PB3xgmPnMCkCvFTt",
+    "page_no": 12,
+    "facility": "積凪KITAKEN棟",
+    "posted_at": "2026-12-05T22:49:01.359318+09:00"
   }
 ]
