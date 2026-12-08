@@ -736,5 +736,14 @@
     "page_no": 13,
     "facility": "積凪KITAKEN棟",
     "posted_at": "2026-12-07T10:30:02.949636+09:00"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "am",
+    "kind": "frequent",
+    "id": "PBHgm2S7GzN36p9w",
+    "page_no": 4,
+    "facility": null,
+    "posted_at": "2026-12-08T15:35:07.607282+09:00"
   }
 ]
