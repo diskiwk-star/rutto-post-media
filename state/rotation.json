@@ -2,10 +2,11 @@
   "daily": {
     "facilities_used": [
       "ARIAKE palm tree house",
+      "ZERO BASE villa",
       "積凪KITAKEN棟",
       "積凪（共通）"
     ],
-    "last_facility": "積凪（共通）",
+    "last_facility": "ZERO BASE villa",
     "pages_used": {
       "積凪KITAKEN棟": [
         "PB69wkJ2qbPNtDJ8"
@@ -29,6 +30,7 @@
         "PBzR3XKC5HVzTBHY"
       ],
       "ZERO BASE villa": [
+        "PB9scLVbRxrp0B0y",
         "PBgjQ6MWfhRN69P5"
       ]
     },
@@ -38,7 +40,7 @@
       "積凪（共通）": "PBd4xHX9D0rGHfPH",
       "Archipelago TSUSHIMA": "PBxBmcnz2dTd8HkV",
       "積凪MOKURASU棟": "PBNcGK2JnPw3s3Dh",
-      "ZERO BASE villa": "PBgjQ6MWfhRN69P5"
+      "ZERO BASE villa": "PB9scLVbRxrp0B0y"
     }
   },
   "frequent": {
