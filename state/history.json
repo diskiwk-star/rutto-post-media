@@ -781,5 +781,14 @@
     "page_no": 15,
     "facility": "ZERO BASE villa",
     "posted_at": "2026-12-12T19:19:29.442684+09:00"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "am",
+    "kind": "frequent",
+    "id": "PBr3C3XVd6N1xbbX",
+    "page_no": 3,
+    "facility": null,
+    "posted_at": "2026-12-13T17:12:49.983338+09:00"
   }
 ]
