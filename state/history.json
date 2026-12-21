@@ -898,5 +898,14 @@
     "page_no": 1,
     "facility": null,
     "posted_at": "2026-12-21T10:01:23.344465+09:00"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "pm",
+    "kind": "daily",
+    "id": "PBBbcJy7SxvjNRjL",
+    "page_no": 34,
+    "facility": "ARIAKE palm tree house",
+    "posted_at": "2026-12-21T21:23:02.802822+09:00"
   }
 ]
