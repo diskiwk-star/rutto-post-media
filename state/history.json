@@ -1006,5 +1006,14 @@
     "page_no": 24,
     "facility": "Archipelago TSUSHIMA",
     "posted_at": "2026-12-27T10:00:22.585268+09:00"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "pm",
+    "kind": "frequent",
+    "id": "PBtpl92t4Hwn04PY",
+    "page_no": 1,
+    "facility": null,
+    "posted_at": "2026-12-27T20:28:50.315184+09:00"
   }
 ]
