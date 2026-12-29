@@ -1033,5 +1033,14 @@
     "page_no": 29,
     "facility": "ARIAKE palm tree house",
     "posted_at": "2026-12-28T22:43:38.533750+09:00"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "am",
+    "kind": "frequent",
+    "id": "PBky40ZKydYPB6d7",
+    "page_no": 5,
+    "facility": null,
+    "posted_at": "2026-12-29T11:38:33.266260+09:00"
   }
 ]
