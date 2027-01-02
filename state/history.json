@@ -1114,5 +1114,14 @@
     "page_no": 3,
     "facility": null,
     "posted_at": "2027-01-02T10:00:36.710786+09:00"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "pm",
+    "kind": "daily",
+    "id": "PBNcGK2JnPw3s3Dh",
+    "page_no": 33,
+    "facility": "積凪MOKURASU棟",
+    "posted_at": "2027-01-02T20:47:54.007803+09:00"
   }
 ]
